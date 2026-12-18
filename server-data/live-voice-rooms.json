@@ -1,0 +1,144 @@
+[
+  {
+    "id": "room_1797529553710",
+    "numericRoomId": "873039",
+    "title": "صاحب البرنامج",
+    "topic": "مرحبا بك",
+    "hostUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+    "hostName": "Owner",
+    "hostAvatar": "/uploads/avatar_d75eb18c3227_1797522871760_bfb3e89e.webp",
+    "coverUrl": "/uploads/room_cover_d75eb18c3227_1797591257708_8f71382e.png",
+    "privacy": "public",
+    "announcement": "مرحبا بك",
+    "seatCount": 13,
+    "micMode": "free",
+    "requireMicApproval": false,
+    "effectTheme": "nebula_violet",
+    "musicPlaying": true,
+    "roomScore": 53311850,
+    "rocketEnergy": 53311850,
+    "rocketLevel": 4,
+    "rocketLaunchCount": 242,
+    "contributors": [
+      {
+        "uid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+        "name": "Owner",
+        "avatarUrl": "/uploads/avatar_d75eb18c3227_1797587554424_088c9981.webp",
+        "coins": 43311850
+      },
+      {
+        "uid": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+        "name": "يوسف الخولي",
+        "avatarUrl": "/uploads/avatar_619768aa2c06_1797586066757_12bb3f64.webp",
+        "coins": 10000000
+      }
+    ],
+    "seats": [
+      {
+        "seatIndex": 0,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 1,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 2,
+        "occupantUid": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+        "occupantName": "يوسف الخولي",
+        "occupantLevel": 120,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 3,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 4,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 5,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 6,
+        "occupantUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+        "occupantName": "Owner",
+        "occupantLevel": 978,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 7,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 8,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 9,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 10,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 11,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      },
+      {
+        "seatIndex": 12,
+        "occupantUid": null,
+        "occupantName": null,
+        "isMuted": false,
+        "isLocked": false
+      }
+    ],
+    "listeners": [
+      {
+        "uid": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+        "name": "يوسف الخولي",
+        "level": 120
+      }
+    ],
+    "micRequests": [],
+    "moderatorUids": [
+      "OJszDI9ZQ8d4zxX2uzH9cdvsY423"
+    ],
+    "createdAt": "2026-12-17T17:48:31.408Z"
+  }
+]

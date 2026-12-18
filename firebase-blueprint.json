@@ -1,0 +1,330 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Public social profile without PII",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "numericId": { "type": "string", "maxLength": 16, "pattern": "^[0-9]{6,7}$" },
+        "specialId": { "type": "string", "maxLength": 16, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "specialIdStyle": { "type": "string", "enum": ["royal_gold", "obsidian_cyan", "crimson_vip", "diamond_prism"] },
+        "customTitle": { "type": "string", "maxLength": 28 },
+        "customTitleStyle": { "type": "string", "enum": ["owner_crown", "super_admin", "royal_violet", "emerald_elite", "crimson_flame"] },
+        "username": { "type": "string", "minLength": 3, "maxLength": 24, "pattern": "^[a-z0-9_]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "bio": { "type": "string", "maxLength": 400 },
+        "country": { "type": "string", "maxLength": 64 },
+        "language": { "type": "string", "enum": ["ar", "en", "tr"] },
+        "xp": { "type": "integer" },
+        "level": { "type": "integer" },
+        "giftsSentProgressUnits": { "type": "integer" },
+        "giftsSentCountTotal": { "type": "integer" },
+        "visibility": { "type": "string", "enum": ["public", "friends", "private"] },
+        "photoVisibility": { "type": "string", "enum": ["public", "friends", "private"] },
+        "friendRequestsPrivacy": { "type": "string", "enum": ["everyone", "friends_of_friends", "none"] },
+        "showLastSeen": { "type": "boolean" },
+        "equippedBubbleId": { "type": "string", "maxLength": 80 },
+        "ownedBubbleIds": { "type": "array" },
+        "role": { "type": "string", "enum": ["user", "support", "moderator", "super_admin", "admin"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "username", "displayName", "xp", "level", "visibility", "createdAt"]
+    },
+    "UserPrivate": {
+      "title": "UserPrivate",
+      "description": "Isolated PII, security settings, and blocked user IDs",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 180 },
+        "twoFactorEnabled": { "type": "boolean" },
+        "deactivated": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "updatedAt"]
+    },
+    "Post": {
+      "title": "Post",
+      "description": "Social feed post, rich media, or poll",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "authorId": { "type": "string", "maxLength": 128 },
+        "kind": { "type": "string", "enum": ["text", "photo", "multi_photo", "video", "short_video", "poll", "shared", "event"] },
+        "content": { "type": "string", "maxLength": 4000 },
+        "mediaType": { "type": "string", "enum": ["image", "video"] },
+        "mediaFilter": { "type": "string", "enum": ["none", "vivid", "warm", "cool", "noir", "vintage", "cinema"] },
+        "mediaOverlay": { "type": "object" },
+        "visibility": { "type": "string", "enum": ["public", "friends", "family"] },
+        "isBanned": { "type": "boolean" },
+        "isSeeded": { "type": "boolean" },
+        "likesCount": { "type": "integer" },
+        "commentsCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "authorId", "kind", "content", "visibility", "createdAt"]
+    },
+    "Family": {
+      "title": "Family",
+      "description": "Large tribe or user-created family community",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "category": { "type": "string", "enum": ["tribe", "friends", "gaming", "creator", "community", "custom"] },
+        "privacy": { "type": "string", "enum": ["public", "private", "approval_required"] },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "weeklyPoints": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "category", "privacy", "ownerUid", "createdAt"]
+    },
+    "GiftItem": {
+      "title": "GiftItem",
+      "description": "Admin-managed digital gift catalog entry with optional image/animation URLs",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "nameAr": { "type": "string", "maxLength": 80 },
+        "nameEn": { "type": "string", "maxLength": 80 },
+        "category": { "type": "string", "enum": ["basic", "premium", "luxury", "seasonal", "limited", "special_event", "family", "creator"] },
+        "priceUnits": { "type": "integer" },
+        "available": { "type": "boolean" }
+      },
+      "required": ["id", "nameAr", "nameEn", "category", "priceUnits", "available"]
+    },
+    "GiftTransaction": {
+      "title": "GiftTransaction",
+      "description": "Immutable digital gift transaction with commission split",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "senderUid": { "type": "string", "maxLength": 128 },
+        "recipientUid": { "type": "string", "maxLength": 128 },
+        "giftId": { "type": "string", "maxLength": 128 },
+        "quantity": { "type": "integer" },
+        "grossUnits": { "type": "integer" },
+        "commissionUnits": { "type": "integer" },
+        "recipientNetUnits": { "type": "integer" },
+        "status": { "type": "string", "enum": ["confirmed", "refunded"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "senderUid", "recipientUid", "giftId", "quantity", "grossUnits", "status", "createdAt"]
+    },
+    "Wallet": {
+      "title": "Wallet",
+      "description": "User financial balances",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "rechargeBalance": { "type": "integer" },
+        "availableEarnings": { "type": "integer" },
+        "pendingEarnings": { "type": "integer" },
+        "rewardsBalance": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "rechargeBalance", "availableEarnings", "pendingEarnings", "rewardsBalance", "updatedAt"]
+    },
+    "TopupOrder": {
+      "title": "TopupOrder",
+      "description": "Coin top-up order in EGP awaiting payment verification",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "uid": { "type": "string", "maxLength": 128 },
+        "username": { "type": "string", "maxLength": 32 },
+        "coinsAmount": { "type": "integer" },
+        "egpAmount": { "type": "number" },
+        "ratePer1000": { "type": "integer" },
+        "provider": { "type": "string", "enum": ["stripe", "moyasar", "unconfigured"] },
+        "status": { "type": "string", "enum": ["created", "awaiting_payment", "verified", "failed", "cancelled"] },
+        "idempotencyKey": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "username", "coinsAmount", "egpAmount", "ratePer1000", "provider", "status", "idempotencyKey", "createdAt", "updatedAt"]
+    },
+    "WithdrawalRequest": {
+      "title": "WithdrawalRequest",
+      "description": "Payout request reviewed by administrators",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "uid": { "type": "string", "maxLength": 128 },
+        "method": { "type": "string", "enum": ["bank_transfer", "paypal", "stc_pay", "wise"] },
+        "amountUnits": { "type": "integer" },
+        "status": { "type": "string", "enum": ["submitted", "under_review", "approved", "processing", "paid", "rejected", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "method", "amountUnits", "status", "createdAt"]
+    },
+    "SupportTicket": {
+      "title": "SupportTicket",
+      "description": "User help & support ticket",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "uid": { "type": "string", "maxLength": 128 },
+        "username": { "type": "string", "maxLength": 32 },
+        "category": { "type": "string", "enum": ["account", "payments", "gifts", "families", "safety", "technical"] },
+        "subject": { "type": "string", "maxLength": 140 },
+        "message": { "type": "string", "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["open", "in_progress", "resolved"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "username", "category", "subject", "message", "status", "createdAt", "updatedAt"]
+    },
+    "WeeklyWinner": {
+      "title": "WeeklyWinner",
+      "description": "Archived weekly competition winner snapshot",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "weekLabel": { "type": "string", "maxLength": 120 },
+        "endedAt": { "type": "string", "format": "date-time" },
+        "topFamilyName": { "type": "string", "maxLength": 80 },
+        "topFamilyPoints": { "type": "integer" },
+        "topMemberName": { "type": "string", "maxLength": 80 },
+        "topMemberPoints": { "type": "integer" }
+      },
+      "required": ["id", "weekLabel", "endedAt", "topFamilyName", "topFamilyPoints", "topMemberName", "topMemberPoints"]
+    },
+    "VoiceRoom": {
+      "title": "VoiceRoom",
+      "description": "Live interactive voice room",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "hostUid": { "type": "string", "maxLength": 128 },
+        "coverUrl": { "type": "string", "maxLength": 512 },
+        "privacy": { "type": "string", "enum": ["public", "private", "password"] },
+        "numericRoomId": { "type": "string", "maxLength": 16 },
+        "seatCount": { "type": "integer" },
+        "micMode": { "type": "string", "enum": ["free", "invite"] },
+        "requireMicApproval": { "type": "boolean" },
+        "effectTheme": { "type": "string", "maxLength": 32 },
+        "musicPlaying": { "type": "boolean" },
+        "roomScore": { "type": "integer" },
+        "rocketEnergy": { "type": "integer" },
+        "rocketLevel": { "type": "integer" },
+        "roomAdmins": { "type": "array" },
+        "bannedUsers": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "title", "hostUid", "privacy", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Public user profiles"
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivate" },
+      "description": "Private PII and security preferences"
+    },
+    "/usernames/{username}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Unique username reservation index"
+    },
+    "/posts/{postId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Social feed posts"
+    },
+    "/posts/{postId}/comments/{commentId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Post comments and replies"
+    },
+    "/stories/{storyId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "24h user stories"
+    },
+    "/families/{familyId}": {
+      "schema": { "$ref": "#/entities/Family" },
+      "description": "Families and tribes"
+    },
+    "/families/{familyId}/members/{memberId}": {
+      "schema": { "$ref": "#/entities/Family" },
+      "description": "Family membership records and roles"
+    },
+    "/gifts/{giftId}": {
+      "schema": { "$ref": "#/entities/GiftItem" },
+      "description": "Admin-managed digital gift catalog"
+    },
+    "/giftTransactions/{txId}": {
+      "schema": { "$ref": "#/entities/GiftTransaction" },
+      "description": "Immutable digital gift ledger"
+    },
+    "/wallets/{userId}": {
+      "schema": { "$ref": "#/entities/Wallet" },
+      "description": "User financial wallets"
+    },
+    "/walletLedger/{entryId}": {
+      "schema": { "$ref": "#/entities/Wallet" },
+      "description": "Immutable wallet ledger entries"
+    },
+    "/topupOrders/{orderId}": {
+      "schema": { "$ref": "#/entities/TopupOrder" },
+      "description": "Coin top-up orders awaiting real payment verification"
+    },
+    "/withdrawals/{withdrawalId}": {
+      "schema": { "$ref": "#/entities/WithdrawalRequest" },
+      "description": "Withdrawal requests and admin reviews"
+    },
+    "/missions/{missionId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Platform missions and reward rules"
+    },
+    "/missionClaims/{claimId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Verified mission completion claims"
+    },
+    "/conversations/{convId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Private and group messaging conversations"
+    },
+    "/conversations/{convId}/messages/{msgId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Encrypted/scoped conversation messages"
+    },
+    "/voiceRooms/{roomId}": {
+      "schema": { "$ref": "#/entities/VoiceRoom" },
+      "description": "Live voice rooms"
+    },
+    "/events/{eventId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Events and memories"
+    },
+    "/notifications/{notifId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "User notifications"
+    },
+    "/reports/{reportId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Content and user moderation reports"
+    },
+    "/supportTickets/{ticketId}": {
+      "schema": { "$ref": "#/entities/SupportTicket" },
+      "description": "User support tickets and admin replies"
+    },
+    "/weeklyWinners/{winnerId}": {
+      "schema": { "$ref": "#/entities/WeeklyWinner" },
+      "description": "Archived weekly competition winners"
+    },
+    "/platformConfig/{configId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Admin platform settings, EGP coin exchange rate, and commission config"
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Authorized platform administrators"
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/Post" },
+      "description": "Immutable administrative audit logs"
+    }
+  }
+}

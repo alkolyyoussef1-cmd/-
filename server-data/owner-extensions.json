@@ -1,0 +1,349 @@
+{
+  "customBadges": [],
+  "customLevelTiers": [],
+  "chatBubbles": [
+    {
+      "id": "bubble_1797529392850_f9ef",
+      "nameAr": "الملك",
+      "nameEn": "King",
+      "imageUrl": "/uploads/bubble_image_d75eb18c3227_1797529359709_d2089cd1.jpg",
+      "priceCoins": 20000,
+      "textColor": "#FFFFFF",
+      "accentColor": "#7C3AED",
+      "paddingPreset": "balanced",
+      "available": true,
+      "isDefaultStarter": false,
+      "createdAt": "2026-12-17T17:43:12.850Z",
+      "updatedAt": "2026-12-17T17:43:12.851Z"
+    },
+    {
+      "id": "bubble_1797529391307_1c1f",
+      "nameAr": "الملك",
+      "nameEn": "King",
+      "imageUrl": "/uploads/bubble_image_d75eb18c3227_1797529359709_d2089cd1.jpg",
+      "priceCoins": 20000,
+      "textColor": "#FFFFFF",
+      "accentColor": "#7C3AED",
+      "paddingPreset": "balanced",
+      "available": true,
+      "isDefaultStarter": false,
+      "createdAt": "2026-12-17T17:43:11.308Z",
+      "updatedAt": "2026-12-17T17:43:11.308Z"
+    }
+  ],
+  "bannedUserIds": [],
+  "bannedPostIds": [],
+  "ownerAuditLogs": [
+    {
+      "id": "aud_srv_1797529393419_e7ed4a",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "save_chat_bubble",
+      "targetType": "chatBubbles",
+      "targetId": "new",
+      "details": "الملك",
+      "createdAt": "2026-12-17T17:43:13.419Z"
+    },
+    {
+      "id": "aud_bub_1797529392851_a63c79",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_create_chat_bubble",
+      "targetType": "chatBubbles",
+      "targetId": "bubble_1797529392850_f9ef",
+      "details": "الملك (20000 TMX)",
+      "createdAt": "2026-12-17T17:43:12.851Z"
+    },
+    {
+      "id": "aud_srv_1797529391935_2a648d",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "save_chat_bubble",
+      "targetType": "chatBubbles",
+      "targetId": "new",
+      "details": "الملك",
+      "createdAt": "2026-12-17T17:43:11.935Z"
+    },
+    {
+      "id": "aud_bub_1797529391308_63a493",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_create_chat_bubble",
+      "targetType": "chatBubbles",
+      "targetId": "bubble_1797529391307_1c1f",
+      "details": "الملك (20000 TMX)",
+      "createdAt": "2026-12-17T17:43:11.308Z"
+    },
+    {
+      "id": "aud_srv_1797410857989_51517e",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "LV 396 (2069918500 XP)",
+      "createdAt": "2026-12-16T08:47:37.989Z"
+    },
+    {
+      "id": "aud_srv_1797410856769_e67927",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "LV 396 (2069918500 XP)",
+      "createdAt": "2026-12-16T08:47:36.769Z"
+    },
+    {
+      "id": "aud_srv_1797410822228_af16d5",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "LV 231 (410849000 XP)",
+      "createdAt": "2026-12-16T08:47:02.228Z"
+    },
+    {
+      "id": "aud_srv_1797410821733_7fa33a",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "LV 231 (410849000 XP)",
+      "createdAt": "2026-12-16T08:47:01.733Z"
+    },
+    {
+      "id": "aud_srv_1797410821211_8134a9",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "LV 231 (410849000 XP)",
+      "createdAt": "2026-12-16T08:47:01.211Z"
+    },
+    {
+      "id": "aud_srv_1797410591178_20b129",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+50000000 rechargeBalance · Owner balance credit (+50000000)",
+      "createdAt": "2026-12-16T08:43:11.178Z"
+    },
+    {
+      "id": "aud_srv_1797410589717_96c99c",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+50000000 rechargeBalance · Owner balance credit (+50000000)",
+      "createdAt": "2026-12-16T08:43:09.717Z"
+    },
+    {
+      "id": "aud_srv_1797410582918_bde9c6",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "LV 120 (57584100 XP)",
+      "createdAt": "2026-12-16T08:43:02.918Z"
+    },
+    {
+      "id": "aud_srv_1797410560064_2bf289",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_update_level",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "LV 156 (126526500 XP)",
+      "createdAt": "2026-12-16T08:42:40.064Z"
+    },
+    {
+      "id": "aud_srv_1797410551393_ddb324",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "+50000000 rechargeBalance · Owner balance credit (+50000000)",
+      "createdAt": "2026-12-16T08:42:31.393Z"
+    },
+    {
+      "id": "aud_srv_1797410550536_4d3a07",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "+50000000 rechargeBalance · Owner balance credit (+50000000)",
+      "createdAt": "2026-12-16T08:42:30.537Z"
+    },
+    {
+      "id": "aud_srv_1797410094406_3af292",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "update_family",
+      "targetType": "families",
+      "targetId": "fam_1797406213729",
+      "details": "{\"isApproved\":true}",
+      "createdAt": "2026-12-16T08:34:54.406Z"
+    },
+    {
+      "id": "aud_srv_1797410082123_33fcda",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "update_family",
+      "targetType": "families",
+      "targetId": "fam_1797406213729",
+      "details": "{\"isApproved\":false}",
+      "createdAt": "2026-12-16T08:34:42.123Z"
+    },
+    {
+      "id": "aud_srv_1797410080993_d45900",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "update_family",
+      "targetType": "families",
+      "targetId": "fam_1797406213729",
+      "details": "{\"isApproved\":true}",
+      "createdAt": "2026-12-16T08:34:40.993Z"
+    },
+    {
+      "id": "aud_srv_1797410079849_8f006f",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "update_family",
+      "targetType": "families",
+      "targetId": "fam_1797406213729",
+      "details": "{\"isApproved\":false}",
+      "createdAt": "2026-12-16T08:34:39.849Z"
+    },
+    {
+      "id": "aud_srv_1797409970864_b27eb4",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "resolve_report",
+      "targetType": "reports",
+      "targetId": "rep_1797407464036",
+      "details": "resolved",
+      "createdAt": "2026-12-16T08:32:50.864Z"
+    },
+    {
+      "id": "aud_srv_1797409970072_f5803e",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "resolve_report",
+      "targetType": "reports",
+      "targetId": "rep_1797407464036",
+      "details": "resolved",
+      "createdAt": "2026-12-16T08:32:50.073Z"
+    },
+    {
+      "id": "aud_srv_1797409809343_78cfda",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "save_gift",
+      "targetType": "gifts",
+      "targetId": "gift_1797409808642",
+      "details": "Tom (150 coins)",
+      "createdAt": "2026-12-16T08:30:09.343Z"
+    },
+    {
+      "id": "aud_srv_1797409808575_d925bd",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "save_gift",
+      "targetType": "gifts",
+      "targetId": "gift_1797409807086",
+      "details": "Tom (150 coins)",
+      "createdAt": "2026-12-16T08:30:08.575Z"
+    },
+    {
+      "id": "aud_srv_1797409716739_99f5ad",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+500 rechargeBalance · Owner balance credit (+500)",
+      "createdAt": "2026-12-16T08:28:36.739Z"
+    },
+    {
+      "id": "aud_srv_1797409716307_3dea82",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+500 rechargeBalance · Owner balance credit (+500)",
+      "createdAt": "2026-12-16T08:28:36.307Z"
+    },
+    {
+      "id": "aud_srv_1797409691344_695a77",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+500 rechargeBalance · Owner balance credit (+500)",
+      "createdAt": "2026-12-16T08:28:11.344Z"
+    },
+    {
+      "id": "aud_srv_1797409690303_243dcf",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "admin_wallet_credit",
+      "targetType": "wallets",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "+500 rechargeBalance · Owner balance credit (+500)",
+      "createdAt": "2026-12-16T08:28:10.303Z"
+    },
+    {
+      "id": "aud_srv_1797409688883_95e159",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "toggle_user_verify",
+      "targetType": "users",
+      "targetId": "pTThbv3Jh8bBfbYY04mk7DDLxdt2",
+      "details": "verified=true",
+      "createdAt": "2026-12-16T08:28:08.883Z"
+    },
+    {
+      "id": "aud_srv_1797409685607_0fedb8",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "toggle_user_verify",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "verified=true",
+      "createdAt": "2026-12-16T08:28:05.607Z"
+    },
+    {
+      "id": "aud_srv_1797409684287_b8a540",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "toggle_user_verify",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "verified=false",
+      "createdAt": "2026-12-16T08:28:04.287Z"
+    },
+    {
+      "id": "aud_srv_1797409683121_f91908",
+      "actorUid": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "actorEmail": "yalkoly52@gmail.com",
+      "action": "toggle_user_verify",
+      "targetType": "users",
+      "targetId": "OJszDI9ZQ8d4zxX2uzH9cdvsY423",
+      "details": "verified=true",
+      "createdAt": "2026-12-16T08:28:03.122Z"
+    }
+  ],
+  "userIdentityOverrides": {}
+}
